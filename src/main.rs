@@ -142,6 +142,7 @@ fn command_output(program: &str, args: &[&str]) -> Option<String> {
     Some(String::from_utf8_lossy(&result.stdout).into_owned())
 }
 
+#[cfg(target_os = "linux")]
 fn first_line(output: Option<String>, fallback: &str) -> String {
     output
         .and_then(|value| value.lines().next().map(str::to_owned))
