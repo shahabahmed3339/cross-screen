@@ -1,0 +1,11 @@
+/target/
+*.log
+*.dmp
+*.etl
+*.pdb
+*.sys
+*.cat
+*.inf
+*.msi
+*.deb
+*.rpm

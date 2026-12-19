@@ -1,0 +1,10 @@
+[package]
+name = "crossscreen"
+version = "0.1.0"
+edition = "2024"
+description = "Local-network virtual second screen for Windows and Linux"
+
+[[bin]]
+name = "crossscreen"
+path = "src/main.rs"
+
